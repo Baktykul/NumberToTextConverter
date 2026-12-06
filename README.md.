@@ -27,8 +27,8 @@
 4. **Обработка остатка:** Оставшаяся часть сотни/десятки/единицы обрабатывается рекурсивно или последовательным вызовом методов `convertHundreds`, `convertTens`, `convertUnits`.
 
 ## 📸 Скриншоты работы программы
-![рузультаты работы](/screenshorts/Снимок экрана 2026-12-06 в 18.55.04.png)
-![рузультаты работы](/screenshorts/Снимок экрана 2026-12-06 в 18.55.17.png)
+![рузультаты работы](/screenshorts/menu.png)
+![рузультаты работы](/screenshorts/result.png)
 ## 🔗 Ссылки
 * **Презентация:** [https://docs.google.com/presentation/d/1ZfOwNUjPyKUYrp60Gah38B9UW6FdosEI/edit?usp=share_link&ouid=106434467013095606439&rtpof=true&sd=true]
 * **Видеоразбор:** [https://drive.google.com/file/d/1SHIqQ19dq2j2zE_ZIfhq4siEXL8mbA3O/view?usp=share_link]
